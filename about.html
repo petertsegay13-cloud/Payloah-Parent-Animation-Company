@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>About — Payloah Parent Company</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      margin: 0;
+      background: #ffffff;
+      color: #222;
+      font-family: system-ui, sans-serif;
+    }
+
+    /* NAVIGATION */
+    nav {
+      width: 100%;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid #d40000;
+    }
+
+    .nav-logo {
+      font-size: 2rem;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+
+    .nav-logo span.red { color: #d40000; }
+    .nav-logo span.white { color: #ffffff; text-shadow: 0 0 4px #d40000; }
+
+    .nav-links a {
+      margin-left: 1.5rem;
+      text-decoration: none;
+      color: #d40000;
+      font-weight: 600;
+    }
+
+    /* PAGE HEADER */
+    .header {
+      text-align: center;
+      padding: 4rem 2rem 2rem;
+    }
+
+    .header-title {
+      font-size: 3rem;
+      font-weight: 700;
+      color: #d40000;
+      margin-bottom: 0.5rem;
+    }
+
+    .header-sub {
+      font-size: 1.1rem;
+      color: #444;
+    }
+
+    /* ABOUT CONTENT */
+    .about-container {
+      max-width: 900px;
+      margin: 3rem auto;
+      padding: 2rem;
+      border: 2px solid #d40000;
+      border-radius: 12px;
+      background: #fff;
+      box-shadow: 0 0 12px rgba(212, 0, 0, 0.15);
+      line-height: 1.7;
+    }
+
+    .section-title {
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: #d40000;
+      margin-top: 2rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .about-text {
+      color: #333;
+      margin-bottom: 1.5rem;
+    }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      padding: 2rem;
+      color: #444;
+      margin-top: 4rem;
+      border-top: 1px solid #ddd;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav>
+    <div class="nav-logo">
+      <span class="red">P</span><span class="white">A</span><span class="red">Y</span><span class="white">L</span><span class="red">O</span><span class="white">A</span><span class="red">H</span>
+    </div>
+
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="studios.html">Studios</a>
+      <a href="leadership.html">Leadership</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <div class="header">
+    <div class="header-title">About Payloah</div>
+    <div class="header-sub">The parent company shaping the future of animation</div>
+  </div>
+
+  <!-- ABOUT CONTENT -->
+  <div class="about-container">
+
+    <div class="section-title">Who We Are</div>
+    <div class="about-text">
+      Payloah is a parent company founded by Peter Tsegay Tekeste with a bold mission: to build, own, and operate a global network of animation studios. Payloah stands at the center of creativity, storytelling, and innovation, serving as the foundation for a growing empire of world‑class animation companies.
+    </div>
+
+    <div class="section-title">Our Vision</div>
+    <div class="about-text">
+      Payloah’s long‑term vision is to establish and oversee <strong>10 independent animation studios</strong>, each with its own identity, style, and creative direction. These studios will operate under the Payloah umbrella while maintaining the freedom to explore unique storytelling and artistic expression.
+    </div>
+
+    <div class="section-title">Our Mission</div>
+    <div class="about-text">
+      Our mission is to push the boundaries of animation by combining creativity, technology, and leadership. Payloah is committed to producing meaningful stories, cinematic experiences, and innovative animation that inspires audiences around the world.
+    </div>
+
+    <div class="section-title">Our First Studio</div>
+    <div class="about-text">
+      MotionFrame Animation Studio Company is the first official studio under Payloah. It represents the beginning of a larger vision — a future where Payloah leads a diverse ecosystem of animation studios, each contributing to a unified creative legacy.
+    </div>
+
+    <div class="section-title">Leadership</div>
+    <div class="about-text">
+      Payloah is led by its Founder and CEO, <strong>Peter Tsegay Tekeste</strong>, whose leadership combines creative direction, technical innovation, and long‑term strategic planning. His goal is to build Payloah into a global powerhouse in the animation industry.
+    </div>
+
+  </div>
+
+  <footer>
+    © <span id="year"></span> Payloah Parent Company — All Rights Reserved
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
+
+
+
+

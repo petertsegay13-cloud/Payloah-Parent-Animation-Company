@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Message Sent — Payloah Parent Company</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      margin: 0;
+      background: #ffffff;
+      color: #222;
+      font-family: system-ui, sans-serif;
+      text-align: center;
+    }
+
+    /* NAVIGATION */
+    nav {
+      width: 100%;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid #d40000;
+    }
+
+    .nav-logo {
+      font-size: 2rem;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+
+    .nav-logo span.red { color: #d40000; }
+    .nav-logo span.white { color: #ffffff; text-shadow: 0 0 4px #d40000; }
+
+    .nav-links a {
+      margin-left: 1.5rem;
+      text-decoration: none;
+      color: #d40000;
+      font-weight: 600;
+    }
+
+    /* SUCCESS BOX */
+    .success-box {
+      max-width: 700px;
+      margin: 6rem auto;
+      padding: 3rem;
+      border: 2px solid #d40000;
+      border-radius: 12px;
+      background: #fff;
+      box-shadow: 0 0 12px rgba(212, 0, 0, 0.15);
+    }
+
+    .success-title {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: #d40000;
+      margin-bottom: 1rem;
+    }
+
+    .success-text {
+      font-size: 1.2rem;
+      color: #444;
+      margin-bottom: 2rem;
+      line-height: 1.7;
+    }
+
+    .btn {
+      background: #d40000;
+      color: white;
+      padding: 0.9rem 1.8rem;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      background: #ff1a1a;
+    }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      padding: 2rem;
+      color: #444;
+      margin-top: 4rem;
+      border-top: 1px solid #ddd;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav>
+    <div class="nav-logo">
+      <span class="red">P</span><span class="white">A</span><span class="red">Y</span><span class="white">L</span><span class="red">O</span><span class="white">A</span><span class="red">H</span>
+    </div>
+
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="studios.html">Studios</a>
+      <a href="leadership.html">Leadership</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <!-- SUCCESS MESSAGE -->
+  <div class="success-box">
+    <div class="success-title">Message Sent Successfully</div>
+    <div class="success-text">
+      Thank you for reaching out to Payloah Parent Company.<br>
+      Your message has been delivered successfully, and we will review it shortly.
+    </div>
+
+    <a class="btn" href="index.html">Return to Home</a>
+  </div>
+
+  <footer>
+    © <span id="year"></span> Payloah Parent Company — All Rights Reserved
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
+
+
+
+
